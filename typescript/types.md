@@ -35,8 +35,7 @@ function login(user: User) {
   switch (user) {
     case 'standard':
       return true;
-    case: 'admin':
-      return true;
+    case: 'admin': return true;
     default:
       // Type sueradmin is not assignable to type 'never'
       const _unreachable: never = user;
@@ -45,5 +44,3 @@ function login(user: User) {
 }
 
 ```
-
-# Function Type
