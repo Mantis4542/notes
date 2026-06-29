@@ -1,7 +1,7 @@
 # Arrays
 
-```js
-let ratings: string[]
+```ts
+let ratings: string[];
 ```
 
 ```js

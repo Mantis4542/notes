@@ -20,7 +20,7 @@
 - `any` disables type checking
 - `unknown` requires type narrowing
 
-```js
+```ts
 if (typeof i === "string") {
   i.toUpperCase();
 }
@@ -28,7 +28,7 @@ if (typeof i === "string") {
 
 - `never` can have no value
 
-```js
+```ts
 type User = 'standard' | 'admin' | 'superuser';
 
 function login(user: User) {
@@ -44,3 +44,29 @@ function login(user: User) {
 }
 
 ```
+
+## Intersections of types
+
+```ts
+type Employee = {
+  name: string;
+};
+
+type Manager = {
+  title: string;
+};
+
+type User = Emplyee & Manager;
+```
+
+## Intersections
+
+```ts
+type Dog = {};
+type Cat = {};
+type Animal = Cat | Dog;
+```
+
+## Creating types from types
+
+https://www.typescriptlang.org/docs/handbook/2/types-from-types.html

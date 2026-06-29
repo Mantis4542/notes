@@ -1,11 +1,17 @@
-type FormDataType = {
-  [key: string]: string | number;
-  name: string;
-  age: number;
-};
+let x = 1;
+let y = 2;
 
-const user: FormDataType = {
-  age: 34,
-  name: "chris",
-  something: "somevalue",
-};
+function addSomething(x: () => number, y: () => number) {
+  return () => x() + y();
+}
+
+const total = addSomething(
+  () => x,
+  () => y,
+);
+
+console.log(total());
+
+x = 2;
+
+console.log(total());

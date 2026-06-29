@@ -1,28 +1,24 @@
 # Functions
 
-```js
-function doSomething(x: number, y: number): number | null {
-
-}
+```ts
+function doSomething(x: number, y: number): number | null {}
 ```
 
-```js
+```ts
 function returnNothing(): void {}
-
 ```
 
-```js
-(x: number, y: number): number => {}
+```ts
+(x: number, y: number): number => {};
 ```
 
-```js
-
-type Add = (a: number, b: number ) => number;
+```ts
+type Add = (a: number, b: number) => number;
 ```
 
 ## Optional Parameters
 
-```js function greet(name: string, title?: string): {
+```ts function greet(name: string, title?: string): {
   if (title) {
     return `Hello, ${title} ${name}`;
   }
@@ -33,14 +29,28 @@ type Add = (a: number, b: number ) => number;
 
 ## Default Parameters
 
-```js
-function employee(name: string, role = 'standard') {
-
-}
+```ts
+function employee(name: string, role = "standard") {}
 ```
 
 ## Rest Parameters
 
-```js
+```ts
 function doSomething(...something: string[]) {}
+```
+
+## Function Overloads
+
+Allows for different return types based on Parameters
+
+```ts
+function addUser(name: string): string;
+function addUser(name: string, age: number): string;
+function addUser(name: string, age?: number) {
+  if (age) {
+    return `${name} is ${age} years old`;
+  }
+
+  return `Hello ${name}`;
+}
 ```
