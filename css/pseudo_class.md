@@ -13,3 +13,5 @@ ul li:nth-child(odd) {
   color: red;
 }
 ```
+
+# Pseudo element
